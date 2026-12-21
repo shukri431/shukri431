@@ -15,7 +15,7 @@ Building digital experiences through code and creativity.
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science Student
+- 🎓 Computer Science graduate
 - 💻 Interested in Full-Stack Development
 - 🌱 Continuously learning and improving my skills
 - 🚀 Building practical web applications
