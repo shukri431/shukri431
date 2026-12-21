@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**shukri431/shukri431** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Shukri 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Full-Stack Developer | Computer Science Student
+
+Building digital experiences through code and creativity.
+
+**Turning ideas into functional web applications.**
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Science Student
+- 💻 Interested in Full-Stack Development
+- 🌱 Continuously learning and improving my skills
+- 🚀 Building practical web applications
+- 🎯 Passionate about problem-solving and technology
+
+## 🛠️ Tech Stack
+
+**Frontend:** HTML, CSS, JavaScript, React
+
+**Backend:** Python, Django, Node.js, Express
+
+**Database:** SQL, PostgreSQL
+
+**Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+
+- 🛍️ Skincare E-Commerce Website
+- 🏨 Online Hotel Booking
+- 🎓 Training Website
+- 🧠 Quiz Application
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shukri431&show_icons=true&theme=tokyonight)
+
+## 🤝 Let's Connect
+
+- GitHub: https://github.com/shukri431
+
+<div align="center">
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
