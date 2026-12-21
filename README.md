@@ -3,7 +3,7 @@
 
 # Hi, I'm Shukri 👋
 
-### Full-Stack Developer | Computer Science Student
+### Full-Stack Developer | Computer Science graduate
 
 Building digital experiences through code and creativity.
 
